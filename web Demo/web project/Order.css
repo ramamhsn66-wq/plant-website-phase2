@@ -1,0 +1,20 @@
+body{font-family:Tahoma,Arial,sans-serif;background:#eef2f0;color:#2d4a3e}
+.site-nav a{font-size:15px;background:#2d4a3e;color:#fff!important;border-radius:10px;padding:7px 10px;text-decoration:none;display:inline-block;margin:4px}
+.site-nav a:hover,.site-nav a:focus{background:#86a799;color:#17372b!important}
+.page-heading h1{color:#2d4a3e;font-weight:800}
+.order-card,.result-card{background:#fffbf9;border:4px double #c1724f;border-radius:22px;padding:clamp(16px,3vw,32px);box-shadow:0 5px 18px rgba(45,74,62,.08)}
+fieldset{border:1px solid #d8c1b6;border-radius:15px;padding:20px;min-width:0}
+legend{float:none;width:auto;padding:0 12px;color:#c1724f;font-weight:800;font-size:1.35rem}
+.form-label{color:#2d4a3e;font-weight:700}
+.form-control,.form-select{border-color:#c9d4cc;min-height:44px}
+.form-control:focus,.form-select:focus{border-color:#6e927d;box-shadow:0 0 0 .2rem rgba(110,146,125,.18)}
+.choice-card{display:flex;align-items:center;gap:9px;height:100%;background:#f2eee9;border:1px solid #dfd4ce;border-radius:12px;padding:13px;cursor:pointer}
+.choice-card input,.tool-card input{accent-color:#2d6a4f}
+.choice-card span,.price-note{color:#a65e3e;font-size:.92rem}
+.tool-card{display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;padding:12px 8px;border:1px solid #dfd4ce;border-radius:12px;background:#f7f5f1;text-align:center;cursor:pointer}
+.tool-card img{width:76px;height:76px;object-fit:contain}.tool-card span{font-weight:600}
+.form-error{color:#b02a37;font-size:.9rem;min-height:1.2em;margin-top:5px}
+.btn-success{background:#2d4a3e;border-color:#2d4a3e}.btn-success:hover{background:#456c59;border-color:#456c59}
+.result-card h2{text-align:center;color:#2d4a3e}.summary-area{background:#f4f7f3;border:2px solid #bac8bb;line-height:1.8;white-space:pre-wrap}
+.confirmation-image{max-width:180px;max-height:150px;object-fit:contain;border-radius:12px}.thank-you{color:#2d4a3e;margin-top:12px;font-size:1.35rem}footer a{color:#2d4a3e}
+@media(max-width:576px){.site-nav a{font-size:13px;padding:6px 8px}fieldset{padding:13px}.order-card,.result-card{border-radius:15px}}
