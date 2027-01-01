@@ -1,0 +1,30 @@
+        nav a{
+	    font-size:15px;
+		background-color:#2d4a3e;
+		color: white;
+		border-radius:10px;
+		padding:4px;
+		text-decoration:none;
+		display:inline-block;
+		margin:5px;
+		}
+		nav a:link{
+		color:white;
+		}
+		nav a:visited{
+		color:white;
+		}
+		a:hover{
+		background-color:#b7c9bb;
+		color: white;
+		}
+		/*class not :active*/
+		nav a.active{
+		border-bottom:3px solid #b5774d;
+		padding-bottom:5px;
+		font-weight:bold;
+		}
+		
+		
+		
+		

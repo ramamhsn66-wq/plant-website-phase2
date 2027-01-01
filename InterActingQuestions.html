@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head>
+		<title>InterActing Questions</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="main.css">
+		<link rel="stylesheet" href="NavigationDesign.css">
+		<style>
+		*:not[nav]{
+		padding:10px;
+		}
+		
+		body{
+		font-family:sans-serif;
+		background-color:#eef2f0;
+		}
+		
+		/*titles*/
+		h1, h2{
+		color:#2d4a3e;
+		text-align:center;
+		font-size:30px;
+		}
+		
+		input{
+		width:100px;
+		}
+		
+		h4{
+		background-color:rgba(45,74,62,0.3);
+		padding:5px;
+		color:#2d4a3e;
+		}
+		
+		button{
+		background-color:#2d4a3e;
+		color:#eef2f0;
+		display:block;
+		margin:20px auto;
+		border-radius:10px;
+		}
+		
+		</style>
+	</head>
+	<body>
+	<div class="container">
+		<nav>
+		<a href="index.html">الصفحة الرئيسية</a> |
+			<a href="Plants.html">قسم النباتات</a> |
+            <a href="CommonProblems.html">مشاكل شائعة</a> |
+	        <a href="LogIn.html">قسم الشراء</a> |
+	        <a href="SuccessStories.html">قصص النجاح</a> |
+			<a href="IrrigationCalculater.html">حاسبة الري</a> |
+	        <a href="InterActingQuestions.html" class="active">اختبر معلوماتك</a> |
+			<a href="AboutUs.html">من نحن</a> |
+			<a href="ContactUs.html">تواصل معنا</a>
+		</nav>
+		<br/>
+	<h1>|| اختبر معلوماتك ||</h1>
+	<h2>أجب عن الأسئلة الاتية لقياس معلوماتك حول العناية بالنباتات🪴</h2>
+	<h4>السؤال 1: ما السبب المحتمل لاصفرار أوراق النبات؟</h4>
+	<form>
+	<input type="radio" name="q1" value="1" onclick="check('q1')">A. زيادة الري<span id="q1"></span><br>
+	<input type="radio" name="q1" value="0" onclick="check('q1')">B. حجم الإصيص<br>
+	<input type="radio" name="q1" value="0" onclick="check('q1')">C. تقليم الأوراق<br>
+	<input type="radio" name="q1" value="0" onclick="check('q1')">D. تسمييد النبتة<br>
+	</form>
+	<h4>السؤال 2: ماذا يجب أن تفعل قبل ري النبتة؟</h4>
+	<form>
+	<input type="radio" name="q2" value="0" onclick="check('q2')">A. وضعها في مكان مشمس<br>
+	<input type="radio" name="q2" value="0" onclick="check('q2')">B. إضافة السماد دائما<br>
+	<input type="radio" name="q2" value="1" onclick="check('q2')">C. فحص رطوبة التربة <span id="q2"></span><br>
+	<input type="radio" name="q2" value="0" onclick="check('q2')">D. تقليم النبتة<br>
+	</form>
+	<h4>السؤال 3: ما أهمية ضوء الشمس للنبات؟</h4>
+	<form>
+	<input type="radio" name="q3" value="0" onclick="check('q3')">A. زيادة رطوبة النبتة<br>
+	<input type="radio" name="q3" value="1" onclick="check('q3')">B. مساعدتها على البناء الضوئي<span id="q3"></span><br>
+	<input type="radio" name="q3" value="0" onclick="check('q3')">C. زيادة حجم النبتة<br>
+	<input type="radio" name="q3" value="0" onclick="check('q3')">D. قتل الحشرات داخل النبتة<br>
+	</form>
+	<h4>السؤال 4: ما المشكلة المحتملة عند ظهور مسحوق أبيض على الأوراق؟</h4>
+	<form>
+	<input type="radio" name="q4" value="0" onclick="check('q4')">A. نقص الإضاءة<br>
+	<input type="radio" name="q4" value="0" onclick="check('q4')">B. نقص الماء<br>
+	<input type="radio" name="q4" value="1" onclick="check('q4')">C. البياض الدقيقي <span id="q4"></span><br>
+	<input type="radio" name="q4" value="0" onclick="check('q4')">D. زيادة الإضاءة<br>
+	</form>
+	<h4>السؤال 5: ماذا قد تشير الجذور الداكنة والطرية؟</h4>
+	<form>
+	<input type="radio" name="q5" value="0" onclick="check('q5')">A. نمو صحي<br>
+	<input type="radio" name="q5" value="0" onclick="check('q5')">B. قرب الإزهار<br>
+	<input type="radio" name="q5" value="1" onclick="check('q5')">C. تعفن الجذور <span id="q5"></span><br>
+	<input type="radio" name="q5" value="0" onclick="check('q5')">D. زيادة السماد<br>
+	</form>
+	<h4>السؤال 6: ماذا تفعل عند اكتشاف حشرات ضارة على نبتتك؟</h4>
+	<form>
+	<input type="radio" name="q6" value="0" onclick="check('q6')">A. تقليم الأوراق<br>
+	<input type="radio" name="q6" value="0" onclick="check('q6')">B. زيادة الري<br>
+	<input type="radio" name="q6" value="0" onclick="check('q6')">C. تغيير الإصيص<br>
+	<input type="radio" name="q6" value="1" onclick="check('q6')">D. فحص نوع الأفة <span id="q6"></span><br>
+	</form>
+	<h4>السؤال 7: ماذا قد تشير الجذور الداكنة والطرية؟</h4>
+	<form>
+	<input type="radio" name="q7" value="0" onclick="check('q7')">A. نمو صحي<br>
+	<input type="radio" name="q7" value="0" onclick="check('q7')">B. قرب الإزهار<br>
+	<input type="radio" name="q7" value="1" onclick="check('q7')">C. تعفن الجذور <span id="q7"></span><br>
+	<input type="radio" name="q7" value="0" onclick="check('q7')">D. زيادة السماد<br>
+	</form>
+	<h4>السؤال 8: ما السبب المحتمل لجفاف أطراف الأوراق؟</h4>
+	<form>
+	<input type="radio" name="q8" value="0" onclick="check('q8')">A. زيادة عدد الأوراق<br>
+	<input type="radio" name="q8" value="0" onclick="check('q8')">B. زيادة حجم الإصيص<br>
+	<input type="radio" name="q8" value="0" onclick="check('q8')">C. تعفن الجذور<br>
+	<input type="radio" name="q8" value="1" onclick="check('q8')">D. انخفاض الرطوبة <span id="q8"></span><br>
+	</form>
+	<h4>السؤال 9: ما التصرف المناسب اذا لاحظت أن أوراق نبتتك أصبحت صفراء، والتربة رطبة جداً؟</h4>
+	<form>
+	<input type="radio" name="q9" value="0" onclick="check('q9')">A. زيادة الري<br>
+	<input type="radio" name="q9" value="0" onclick="check('q9')">B. إضافة سماد<br>
+	<input type="radio" name="q9" value="1" onclick="check('q9')">C. فحص التصريف والري عند الحاجة <span id="q9"></span><br>
+	<input type="radio" name="q9" value="0" onclick="check('q9')">D. تغيير مكان النبتة<br>
+	</form>
+	<form>
+	<h4>السؤال 10:لديك نبتة داخلية تحتاج إلى ضوء ساطع غير مباشر.أين المكان الأنسب؟</h4>
+	<input type="radio" name="q10" value="1" onclick="check('q10')">A. قرب نافذة بإضاءة مناسبة <span id="q10"></span><br>
+	<input type="radio" name="q10" value="0" onclick="check('q10')">B. داخل خزانة مغلقة<br>
+	<input type="radio" name="q10" value="0" onclick="check('q10')">C. في غرفة مظلمة<br>
+	<input type="radio" name="q10" value="0" onclick="check('q10')">D. تحت أشعة الشمس القوية مباشرة<br>
+	</form>
+		<button onclick="mark()">تحقق من علامتك</button>
+	<p id="result" style="display:block;"></p>
+	</div>
+	
+	
+	<script src="InteractingQ.js"></script>
+			<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		</body>
+	</html>
